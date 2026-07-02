@@ -1,0 +1,13 @@
+# Python
+hotel_management/__pycache__/
+hotel_management/*.pyc
+hotel_management/hotel.db
+hotel_management/invoices/
+
+# Logs
+logs.txt
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
